@@ -1,0 +1,6 @@
+{
+  "name": "WALKIN.",
+  "description": "WALKIN. is a premium, interactive product showcase and curation platform for high-end gadgets, laptops, mobile phones, and cameras.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
